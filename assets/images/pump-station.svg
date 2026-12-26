@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 550" font-family="Arial, sans-serif" fill="#f2fafa">
+<rect width="900" height="550" fill="#112f42"/>
+<g transform="translate(94 73)">
+<text font-size="19" font-weight="700" fill="#7be4cd" letter-spacing="2">PS-01  /  208 V PANEL</text>
+<text y="59" font-size="39" font-weight="700">Voltage under 30% growth</text>
+<g stroke="#366172"><path d="M70 124H696M70 220H696M70 316H696"/></g>
+<g text-anchor="end" font-size="18"><text x="57" y="130">96%</text><text x="57" y="226">95%</text><text x="57" y="322">94%</text></g>
+<path d="M70 220H696" stroke="#f7cf8a" stroke-width="3" stroke-dasharray="9 7"/>
+<text x="692" y="209" text-anchor="end" font-size="19" fill="#f7cf8a">Target</text>
+<path d="M210 272L497 190" stroke="#cce5eb" stroke-width="4"/>
+<circle cx="210" cy="272" r="11" fill="#ffac74"/><circle cx="497" cy="190" r="11" fill="#7be4cd"/>
+<g font-size="27" text-anchor="middle" font-weight="700"><text x="210" y="258" fill="#ffbf95">196.5 V</text><text x="497" y="168" fill="#7be4cd">198.3 V</text></g>
+<g font-size="23" text-anchor="middle"><text x="210" y="360">45 kVA</text><text x="497" y="360">75 kVA</text></g>
+<text x="358" y="407" text-anchor="middle" font-size="19" fill="#b1d2db">Auxiliary transformer rating</text></g></svg>
